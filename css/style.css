@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #080e1b;
+    color: #f5dfaa;
+}
+
+.welcome-screen {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    background:
+    linear-gradient(rgba(8, 14, 27, 0.35), rgba(8, 14, 27, 0.55)),
+    url("../assets/images/photo_5855160569558667808_y.jpg")
+    center / cover no-repeat; 
+          
+
+.top-bar {
+    width: 100%;
+    padding: 30px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #e9c477;
+    letter-spacing: 3px;
+}
+
+.subtitle {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #c7a66a;
+}
+
+.hieroglyphs {
+    color: #e4bd72;
+    opacity: 0.45;
+    font-size: 27px;
+    letter-spacing: 15px;
+    margin-top: 35px;
+    z-index: 2;
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 3;
+    padding: 20px;
+    margin-bottom: 100px;
+}
+
+.welcome-label {
+    color: #d7b66f;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    color: #f5d99b;
+    margin-bottom: 20px;
+
+    text-shadow: 0 0 25px #c58d3d;
+}
+
+.hero-content h2 {
+    font-size: 21px;
+    color: #e4c58e;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.9;
+    max-width: 650px;
+    text-align: center;
+}
+ 
+.start-button {
+    background: linear-gradient(135deg, #e8c477, #a97835);
+    color: #171522;
+
+    border: 1px solid #f5d99b;
+    border-radius: 5px;
+
+    padding: 15px 45px;
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px #d5a74d;
+}
+
+.sound-button {
+    display: block;
+    margin: 20px auto;
+    background: transparent;
+    border: none;
+    color: #d9bd83;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.pyramids {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 35%;
+    z-index: 1;
+    background: linear-gradient(transparent, #090d17);
+}
+
+.pyramid {
+    position: absolute;
+    bottom: 0;
+    background: linear-gradient(110deg, #30251e, #a27a45);
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.pyramid-one {
+    width: 300px;
+    height: 240px;
+    left: 10%;
+}
+
+.pyramid-two {
+    width: 430px;
+    height: 340px;
+    left: 35%;
+}
+
+.pyramid-three {
+    width: 250px;
+    height: 200px;
+    right: 5%;
+}
+
+footer {
+    position: absolute;
+    bottom: 20px;
+    z-index: 4;
+
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #c5a56c;
+}
+
+.language-screen {
+    display: none;
+    min-height: 100vh;
+
+    align-items: center;
+    justify-content: center;
+
+    background: radial-gradient(#30251f, #080e1b);
+}
+
+.language-card {
+    text-align: center;
+    padding: 45px;
+    border: 1px solid #b99553;
+    border-radius: 12px;
+    background: #111a2b;
+    width: min(90%, 400px);
+}
+
+.card-symbol {
+    font-size: 55px;
+    color: #e9c477;
+}
+
+.language-card h2 {
+    margin: 20px 0;
+    color: #f5d99b;
+}
+
+.language-card p {
+    color: #c7a66a;
+    margin-bottom: 25px;
+}
+
+.language-button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+
+    background: transparent;
+    border: 1px solid #b99553;
+    border-radius: 5px;
+
+    color: #f5d99b;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.language-button:hover {
+    background: #b99553;
+    color: #111a2b;
+}
+
+@media (max-width: 600px) {
+    .subtitle {
+        font-size: 9px;
+    }
+
+    .pyramid-one {
+        left: -20%;
+    }
+
+    .pyramid-two {
+        left: 25%;
+        width: 280px;
+        height: 230px;
+    }
+
+    .pyramid-three {
+        right: -20%;
+    }
+
+    .hieroglyphs {
+        font-size: 19px;
+        letter-spacing: 7px;
+    }
+}
+.pyramids {
+    display: none;
+}
+h1, h2 {
+    font-family: 'Changa', sans-serif;
+    font-weight: 800;
+    font-style: italic;
+}
+body {
+    font-family: 'Tajawal', sans-serif;
+}

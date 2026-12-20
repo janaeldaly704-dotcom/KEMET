@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KEMET | Discover Egypt</title>
+
+    <link rel="stylesheet" href="css/style.css">
+ <link href="https://fonts.googleapis.com/css2?family=Changa:wght@700;800&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <main class="welcome-screen" id="welcomeScreen">
+
+        <div class="stars"></div>
+
+        <header class="top-bar">
+            <div class="logo">𓂀 KEMET</div>
+            <div class="subtitle">THE SOUL OF EGYPT</div>
+        </header>
+
+        <div class="hieroglyphs">
+            𓂀 𓆣 𓅓 𓇳 𓊹 𓋹
+        </div>
+
+        <section class="hero-content">
+
+            <p class="welcome-label">A JOURNEY THROUGH TIME</p>
+
+            <h1>أهلاً بيك في أم  الدنيا</h1>
+
+            <h2>اكتشف روح الحضارة المصرية</h2>
+
+            <p class="description">
+                رحلة استثنائية بين أسرار التاريخ،
+                وعظمة الحضارة، وسحر التراث المصري.
+            </p>
+
+            <button class="start-button" id="startButton">
+                ابدأ الرحلة
+                <span>←</span>
+            </button>
+
+            <button class="sound-button" id="soundButton">
+                ♫ تشغيل الموسيقى
+            </button>
+
+        </section>
+
+        <div class="pyramids">
+            <div class="pyramid pyramid-one"></div>
+            <div class="pyramid pyramid-two"></div>
+            <div class="pyramid pyramid-three"></div>
+        </div>
+
+        <footer>
+            <span>𓋹</span>
+            ANCIENT EGYPT · ENDLESS DISCOVERY
+            <span>𓋹</span>
+        </footer>
+
+    </main>
+
+    <section class="language-screen" id="languageScreen">
+
+        <div class="language-card">
+
+            <div class="card-symbol">𓂀</div>
+
+            <h2>اختر لغتك</h2>
+
+            <p>Choose your language</p>
+
+            <button class="language-button" data-language="ar">
+                العربية
+            </button>
+
+            <button class="language-button" data-language="en">
+                English
+            </button>
+
+        </div>
+
+    </section>
+
+    <audio id="backgroundMusic"
+        src="assets/audio/kemet-theme.mp3"
+        loop>
+    </audio>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
